@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found Portal</title>
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Campus Lost & Found</div>
+        <nav>
+            <a href="#report">Report Item</a>
+            <a href="#items">Recent Items</a>
+            <a href="about.html"About</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Lost Something on Campus?</h1>
+        <p>Report lost items or help return found items to their owners easily.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        
+        <!-- Form Section -->
+        <section id="report" class="form-card">
+            <h2>Report Lost or Found Item</h2>
+            <form id="itemForm">
+                <div class="input-group">
+                    <label>Status:</label>
+                    <select id="itemStatus">
+                        <option value="Lost">Lost</option>
+                        <option value="Found">Found</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Item Name:</label>
+                    <input type="text" id="itemName" placeholder="e.g., Blue Backpack, Student ID Card" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Location & Details:</label>
+                    <textarea id="itemDesc" rows="3" placeholder="Where and when was it lost/found?" required></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label>Upload Picture:</label>
+                    <input type="file" id="itemImage" accept="image/*">
+                </div>
+
+                <button type="submit" class="btn">Submit Report</button>
+            </form>
+        </section>
+
+        <!-- Display Items Section (with sample pictures) -->
+        <section id="items" class="items-section">
+            <h2>Recent Lost & Found Items</h2>
+            <div id="itemsGrid" class="grid">
+                
+                <!-- Sample Card 1 -->
+                <div class="card">
+                    <span class="badge lost">Lost</span>
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80" alt="Backpack">
+                    <div class="card-body">
+                        <h3>Black Laptop Backpack</h3>
+                        <p>Left near the Main Library entrance around 2:00 PM.</p>
+                    </div>
+                </div>
+
+                <!-- Sample Card 2 -->
+                <div class="card">
+                    <span class="badge found">Found</span>
+                    <img src="https://images.unsplash.com/photo-1589492477829-5e65395b66cc?w=400&q=80" alt="Phone">
+                    <div class="card-body">
+                        <h3>Smartphone with Blue Case</h3>
+                        <p>Found on a bench in the Computer Science department.</p>
+                    </div>
+                </div>
+
+                <!-- Sample Card 3 -->
+                <div class="card">
+                    <span class="badge lost">Lost</span>
+                    <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=400&q=80" alt="Keys">
+                    <div class="card-body">
+                        <h3>Keychain with 3 Keys</h3>
+                        <p>Dropped somewhere near the campus cafeteria.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Campus Lost & Found Portal. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript file link -->
+    <script src="script.js"></script>
+</body>
+</html>
